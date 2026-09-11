@@ -1,8 +1,8 @@
 # Villager Trading Plus
 
 <center text-align='center'>
-<a href='https://modrinth.com/mod/clickthrough+/versions?l=fabric'><img alt="fabric" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/fabric_vector.svg"></a>
-<a href='https://modrinth.com/mod/clickthrough+/versions?l=neoforge&l=forge'><img alt="forge" height="56" src="https://resources.godsted.com/modrinth/NeoForge2.svg"></a>
+<a href='https://modrinth.com/mod/trading+/versions?l=fabric'><img alt="fabric" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/fabric_vector.svg"></a>
+<a href='https://modrinth.com/mod/trading+/versions?l=neoforge&l=forge'><img alt="forge" height="56" src="https://resources.godsted.com/modrinth/NeoForge2.svg"></a>
 
 </center><br>
 
@@ -14,7 +14,7 @@ You can trade normally by sneaking.
 
 ## Installation
 
-ClickThrough Plus is a completely clientside mod for Fabric and NeoForge.
+Villager Trading Plus is a completely clientside mod for Fabric and NeoForge.
 - On Fabric, [Fabric API](https://modrinth.com/mod/fabric-api) is required.
 - On NeoForge, no dependencies are required.
 - Mod settings are available with [Mod Menu](https://modrinth.com/mod/mod-menu) (only required on Fabric) and [Cloth Config](https://modrinth.com/mod/cloth-config).

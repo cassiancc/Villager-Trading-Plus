@@ -186,8 +186,8 @@ publishMods {
 publishing {
     publications {
         create<MavenPublication>("maven") {
-            groupId = "cc.cassian.clickthrough"
-            artifactId = "clickthrough-plus-fabric"
+            groupId = "cc.cassian.trading"
+            artifactId = "trading-plus-fabric"
             version = "${property("mod.version")}+${property("deps.minecraft")}"
 
             from(components["java"])

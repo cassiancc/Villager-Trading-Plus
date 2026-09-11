@@ -188,8 +188,8 @@ publishMods {
 publishing {
     publications {
         create<MavenPublication>("maven") {
-            groupId = "cc.cassian.clickthrough"
-            artifactId = "clickthrough-plus-neoforge"
+            groupId = "cc.cassian.trading"
+            artifactId = "trading-plus-neoforge"
             version = "${property("mod.version")}+${property("deps.minecraft")}"
 
             from(components["java"])
