@@ -26,14 +26,15 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(MerchantScreen.class)
 public abstract class MerchantScreenMixin extends AbstractContainerScreen<MerchantMenu> {
-    
-    @Shadow private int shopItem;
+
+    @Shadow
+    private int selectedOfferIndex;
 
     public MerchantScreenMixin(MerchantMenu merchantContainer_1, Inventory playerInventory_1, Component text_1) {
         super(merchantContainer_1, playerInventory_1, text_1);
     }
     
-    @Inject(method="postButtonClick", at=@At("RETURN"))
+    @Inject(method="selectTrade", at=@At("RETURN"))
     public void tradeOnSetRecipeIndex(CallbackInfo ci) {
         if (Minecraft.getInstance().hasControlDown() || !VillagerTrading.CONFIG.enabled) {
             return;
@@ -41,6 +42,6 @@ public abstract class MerchantScreenMixin extends AbstractContainerScreen<Mercha
         this.slotClicked(null, 0, 0, QUICK_MOVE);
         this.slotClicked(null, 1, 0, QUICK_MOVE);
 
-        ((AutoTrade)this).trade(shopItem);
+        ((AutoTrade)this).trade(selectedOfferIndex);
     }
 }

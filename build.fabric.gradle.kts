@@ -171,7 +171,7 @@ publishMods {
         minecraftVersions.add(property("deps.minecraft").toString())
         minecraftVersions.addAll(additionalVersions)
         requires("fabric-api")
-        optional("mcqoy")
+        optional("asphodel-api")
     }
 
     curseforge {

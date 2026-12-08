@@ -24,9 +24,8 @@ stonecutter {
                 version("$version-$it", version).buildscript = "build.$it.gradle.kts"
             }
 
-        match("26.1", "fabric")
-        match("26.3", "fabric")
+        match("26.4", "fabric")
 
-        vcsVersion = "1.21.11-fabric"
+        vcsVersion = "26.4-fabric"
     }
 }
